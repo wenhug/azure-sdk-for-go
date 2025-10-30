@@ -15,3 +15,5 @@ require (
 	golang.org/x/text v0.28.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
+
+replace github.com/Azure/azure-sdk-for-go/sdk/internal => github.com/wenhug/azure-sdk-for-go/sdk/internal v1.11.3-custom
